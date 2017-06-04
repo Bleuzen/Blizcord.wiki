@@ -13,7 +13,7 @@ This project (and the wiki) is still in a very early stage.
 
   **Linux**:
    - If installed using the Debian (deb) or arch (pkg.tar.xz) package:
-       Open a Terminal and type "blizcord" or "blizcord-gui"
+       Open a Terminal and type `blizcord` or `blizcord-gui`
    - Zip Version: `chmod +x Blizcord.sh` and `./Blizcord`
 
   **Windows**:
