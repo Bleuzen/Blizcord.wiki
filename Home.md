@@ -30,4 +30,20 @@ Click on `New App` -> Give it a name, description and icon and click `Create App
 
 The other options you can setup as you want.
 
+
+**Config Options**
+
+Control channel: A name of a text channel, where you can control the bot. It will read all messages / commands from this channel. Type `!help` into this channel to see all commands.
+
+Command prefix: self explaining
+
+Voice channel: The voice channel which the bot joins when it starts playing music / sounds.
+
+Admins role: A name of a role on your server. All user that are in this role, can control the bot.
+
+Display song as game: If the bot should display the current song's title as it's game.
+
+Update check: How often it should check for updates.
+
+
 When you are done, click `Apply` and (in the main window) `Start`.
