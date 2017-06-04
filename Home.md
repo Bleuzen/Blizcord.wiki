@@ -46,4 +46,4 @@ Display song as game: If the bot should display the current song's title as it's
 Update check: How often it should check for updates.
 
 
-When you are done, click `Apply` and (in the main window) `Start`.
+**When you are done, hit `Apply` and (in the main window) `Start`.**
