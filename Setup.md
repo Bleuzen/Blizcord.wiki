@@ -5,14 +5,13 @@ To get your Bot token, follow this link: https://discordapp.com/developers/appli
 
 Click on `New App` -> Give it a name, description and icon and click `Create App` -> `Create a Bot User` -> `Yes, do it!` -> Under APP BOT USER behind 'Token:' click on `click to reveal` -> copy the shown token and paste it into the Blizcord GUI behind 'Bot token:'.
 
-The other options you can setup as you want.
 
-
-**Config Options**
+**Other Config Options**
 
 Control channel: A name of a text channel, where you can control the bot. It will read all messages / commands from this channel. Type `!help` into this channel to see all commands.
+The bot will crash, if this channel does not exist.
 
-Command prefix: self explaining
+Command prefix: prefix string for all commands. Default: `!`
 
 Voice channel: The voice channel which the bot joins when it starts playing music / sounds.
 
