@@ -15,7 +15,7 @@ Command prefix: prefix string for all commands. Default: `!`
 
 Voice channel: The voice channel which the bot joins when it starts playing music / sounds.
 
-Admins role: A name of a role on your server. All user that are in this role, can control the bot.
+Admins role: A name of a role on your server. All user that are in this role, can control the bot. You can also let it blank, so that only the server owner can control the bot.
 
 Display song as game: If the bot should display the current song's title as it's game.
 
