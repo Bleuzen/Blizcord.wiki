@@ -8,10 +8,10 @@ Click on `New App` -> Give it a name, description and icon and click `Create App
 
 **Other Config Options**
 
-Control channel: A name of a text channel, where you can control the bot. It will read all messages / commands from this channel. Type `!help` into this channel to see all commands.
-The bot will crash, if this channel does not exist.
+Control channel: A name of a text channel of your sever, where you can control the bot. It will read all messages / commands from this channel. Type `!help` into this channel to see all commands.
+The bot will try to create this channel, if it does not exist. Otherwise it will crash.
 
-Command prefix: prefix string for all commands. Default: `!`
+Command prefix: prefix string for all commands. Default: "!"
 
 Voice channel: The voice channel which the bot joins when it starts playing music / sounds.
 
